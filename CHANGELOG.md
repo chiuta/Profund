@@ -1,5 +1,9 @@
 # Jurnal de modificări
 
+## Nepublicat
+
+- Nou: butonul „Printează favoritele (cărți)” — tipărește (sau salvează ca PDF) doar cărțile păstrate ca favorite, în aceeași machetă tăiabilă ca pachetul întreg; favoritele rămân doar în memorie. Etichetă în 8 limbi (cele neromâne asistate de AI). Test: tests/fav-print.test.mjs.
+
 ## 2.1.3 — 2026-11-19
 
 - `<meta charset>` este acum primul element din `<head>`, în primii 1024 de octeți, cum cere specificația HTML; înainte îl depărta un comentariu-banner de câțiva KB, deci declarația codificării era în afara ferestrei pe care browserele o citesc înainte de analiză (constatat de analiza statică din 19 noiembrie 2026; nu s-a observat o afișare greșită în Chrome)
