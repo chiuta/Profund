@@ -81,11 +81,11 @@ Feinschliff für Mobilgeräte und Barrierefreiheit: Text mit mindestens 12 px un
 
 ## Lizenz
 
-MIT-Lizenz — siehe die Datei LICENSE
+Apache-2.0-Lizenz — siehe die Datei LICENSE
 
 ## Rechte und Namensnennung
 
-- **Anteil des Autors:** der Code der Anwendung und der originale Beitrag (die Adaption, die Übersetzungen RO/EN/FR, die Oberfläche). Die MIT-Lizenz im Header von `index.html` und in `LICENSE` gilt **nur** für diesen Anteil.
+- **Anteil des Autors:** der Code der Anwendung und der originale Beitrag (die Adaption, die Übersetzungen RO/EN/FR, die Oberfläche). Die Apache-2.0-Lizenz im Header von `index.html` und in `LICENSE` gilt **nur** für diesen Anteil.
 - **Anteil Dritter:** Die Fragen sind dem Kartenspiel [deepcards.org](https://deepcards.org/) nachempfunden (ein Projekt aus dem TROM-Ökosystem; die App weist im Untertitel und in der Fußzeile darauf hin). Die Originale verbleiben bei ihren Rechteinhabern; **die MIT-Lizenz erstreckt sich nicht auf sie**. Die Rechte an Materialien Dritter liegen bei ihren Inhabern. Die Lizenz der Originale ist in diesem Repository nicht geprüft.
 - **Berichtigung / Rücknahme:** Wenn du Rechteinhaber oder eine erwähnte Person bist und eine Berichtigung oder Rücknahme wünschst, schreibe an alexio@trom.tf; wir antworten innerhalb von 7 Tagen.
 - Der Hinweis ist auch in der App sichtbar (Fußzeile, RO / EN / FR).

@@ -81,11 +81,11 @@ mobil és kisegítő finomítások: legalább 12 px-es szöveg és legalább 24 
 
 ## Licenc
 
-MIT licenc — lásd a LICENSE fájlt
+Apache-2.0 licenc — lásd a LICENSE fájlt
 
 ## Jogok és forrásmegjelölés
 
-- **A szerző része:** az alkalmazás kódja és az eredeti hozzájárulás (az adaptáció, az RO/EN/FR fordítások, a felület). Az `index.html` fejlécében és a `LICENSE` fájlban szereplő MIT licenc **kizárólag** erre a részre vonatkozik.
+- **A szerző része:** az alkalmazás kódja és az eredeti hozzájárulás (az adaptáció, az RO/EN/FR fordítások, a felület). Az `index.html` fejlécében és a `LICENSE` fájlban szereplő Apache-2.0 licenc **kizárólag** erre a részre vonatkozik.
 - **Harmadik felek része:** a kérdések a [deepcards.org](https://deepcards.org/) kártyajáték alapján készültek (a TROM-ökoszisztéma projektje; az alkalmazás az alcímben és a láblécben jelzi). Az eredetik jogtulajdonosaiknál maradnak; **az MIT licenc nem terjed ki rájuk**. A harmadik felek anyagaihoz fűződő jogok a tulajdonosaikat illetik. Az eredetik licencét ebben a tárolóban nem ellenőriztük.
 - **Helyreigazítás / visszavonás:** ha jogtulajdonos vagy megemlített személy vagy, és helyreigazítást vagy visszavonást szeretnél, írj az alexio@trom.tf címre; 7 napon belül válaszolunk.
 - A közlemény az alkalmazásban is látható (lábléc, RO / EN / FR).

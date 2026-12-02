@@ -83,11 +83,11 @@ mobile and accessibility polish: text at least 12 px and touch targets at least 
 
 ## License
 
-MIT License — see the LICENSE file
+Apache License 2.0 — see the LICENSE file
 
 ## Rights and attribution
 
-- **The author's part:** the application code and the original contribution (the adaptation, the RO/EN/FR translations, the interface). The MIT license in the `index.html` header and in `LICENSE` applies **only** to this part.
+- **The author's part:** the application code and the original contribution (the adaptation, the RO/EN/FR translations, the interface). The Apache License 2.0 in the `index.html` header and in `LICENSE` applies **only** to this part.
 - **The third parties' part:** the questions are adapted from the card game [deepcards.org](https://deepcards.org/) (a project from the TROM ecosystem; the app points to it in the subtitle and in the footer). The originals remain with their rightsholders; **the MIT license does not cover them**. Rights in third-party materials belong to their holders. The license of the originals has not been verified in this repository.
 - **Rectification / withdrawal:** if you are a rightsholder or a person mentioned and wish a correction or withdrawal, write to alexio@trom.tf; we reply within 7 days.
 - The notice is also visible in the app (footer, RO / EN / FR).

@@ -81,11 +81,11 @@ rifiniture per mobile e accessibilità: testo di almeno 12 px e aree tattili di 
 
 ## Licenza
 
-Licenza MIT — vedi il file LICENSE
+Licenza Apache-2.0 — vedi il file LICENSE
 
 ## Diritti e attribuzione
 
-- **Parte dell'autore:** il codice dell'applicazione e il contributo originale (l'adattamento, le traduzioni RO/EN/FR, l'interfaccia). La licenza MIT nell'intestazione di `index.html` e in `LICENSE` si applica **solo** a questa parte.
+- **Parte dell'autore:** il codice dell'applicazione e il contributo originale (l'adattamento, le traduzioni RO/EN/FR, l'interfaccia). La licenza Apache-2.0 nell'intestazione di `index.html` e in `LICENSE` si applica **solo** a questa parte.
 - **Parte di terzi:** le domande sono adattate dal gioco di carte [deepcards.org](https://deepcards.org/) (un progetto dell'ecosistema TROM; l'app lo indica nel sottotitolo e nel piè di pagina). Gli originali restano ai rispettivi titolari; **la licenza MIT non li copre**. I diritti sui materiali di terzi appartengono ai loro titolari. La licenza degli originali non è verificata in questo repository.
 - **Rettifica / ritiro:** se sei un titolare di diritti o una persona menzionata e desideri una correzione o il ritiro, scrivi a alexio@trom.tf; rispondiamo entro 7 giorni.
 - L'avviso è visibile anche nell'app (piè di pagina, RO / EN / FR).

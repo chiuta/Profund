@@ -84,11 +84,11 @@ finisaje pentru mobil și accesibilitate: text de cel puțin 12 px și ținte ta
 
 ## Licență
 
-Licență MIT — vezi fișierul LICENSE
+Licență Apache-2.0 — vezi fișierul LICENSE
 
 ## Drepturi și atribuire
 
-- **Partea autorului:** codul aplicației și contribuția originală (adaptarea, traducerile RO/EN/FR, interfața). Licența MIT din antetul `index.html` și din `LICENSE` se aplică **doar** acestei părți.
+- **Partea autorului:** codul aplicației și contribuția originală (adaptarea, traducerile RO/EN/FR, interfața). Licența Apache-2.0 din antetul `index.html` și din `LICENSE` se aplică **doar** acestei părți.
 - **Partea terților:** întrebările sunt adaptate după jocul de cărți [deepcards.org](https://deepcards.org/) (proiect din ecosistemul TROM; aplicația îl indică în subtitlu și în subsol). Originalele rămân ale titularilor lor; **licența MIT nu le acoperă**. Drepturile asupra materialelor terțe aparțin titularilor. Licența originalelor nu este verificată în acest repository.
 - **Rectificare / retragere:** dacă ești titular de drepturi sau persoană menționată și dorești corectarea sau retragerea, scrie la alexio@trom.tf; răspundem în 7 zile.
 - Nota este vizibilă și în aplicație (subsol, RO / EN / FR).
@@ -101,4 +101,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf. Aplicația îl me
 
 ## Rezumat
 
-Profund este un joc de cărți cu întrebări, fără comerț, într-un singur fișier (150 de cărți), pentru conversații cu sens, în română, engleză și franceză. Oferă patru moduri de joc, o listă opțională de jucători (doar în memorie) care arată cui îi vine rândul să răspundă, scurtături de tastatură, un pachet de cărți online, cărți tipărite în PDF și o descărcare de text. În localStorage se stochează doar limba aleasă; nu s-au găsit cereri externe, iar formularul de contact folosește mailto. Adaptat după deepcards.org. Licența MIT se aplică numai codului și contribuției originale a autorului; întrebările originale rămân la titularii drepturilor. Cereri de rectificare/retragere: alexio@trom.tf (răspuns în 7 zile).
+Profund este un joc de cărți cu întrebări, fără comerț, într-un singur fișier (150 de cărți), pentru conversații cu sens, în română, engleză și franceză. Oferă patru moduri de joc, o listă opțională de jucători (doar în memorie) care arată cui îi vine rândul să răspundă, scurtături de tastatură, un pachet de cărți online, cărți tipărite în PDF și o descărcare de text. În localStorage se stochează doar limba aleasă; nu s-au găsit cereri externe, iar formularul de contact folosește mailto. Adaptat după deepcards.org. Licența Apache-2.0 se aplică numai codului și contribuției originale a autorului; întrebările originale rămân la titularii drepturilor. Cereri de rectificare/retragere: alexio@trom.tf (răspuns în 7 zile).
