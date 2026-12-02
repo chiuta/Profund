@@ -86,7 +86,7 @@ Apache-2.0 licenc — lásd a LICENSE fájlt
 ## Jogok és forrásmegjelölés
 
 - **A szerző része:** az alkalmazás kódja és az eredeti hozzájárulás (az adaptáció, az RO/EN/FR fordítások, a felület). Az `index.html` fejlécében és a `LICENSE` fájlban szereplő Apache-2.0 licenc **kizárólag** erre a részre vonatkozik.
-- **Harmadik felek része:** a kérdések a [deepcards.org](https://deepcards.org/) kártyajáték alapján készültek (a TROM-ökoszisztéma projektje; az alkalmazás az alcímben és a láblécben jelzi). Az eredetik jogtulajdonosaiknál maradnak; **az MIT licenc nem terjed ki rájuk**. A harmadik felek anyagaihoz fűződő jogok a tulajdonosaikat illetik. Az eredetik licencét ebben a tárolóban nem ellenőriztük.
+- **Harmadik felek része:** a kérdések a [deepcards.org](https://deepcards.org/) kártyajáték alapján készültek (a TROM-ökoszisztéma projektje; az alkalmazás az alcímben és a láblécben jelzi). Az eredetik jogtulajdonosaiknál maradnak; **az Apache-2.0 licenc nem terjed ki rájuk**. A harmadik felek anyagaihoz fűződő jogok a tulajdonosaikat illetik. Az eredetik licencét ebben a tárolóban nem ellenőriztük.
 - **Helyreigazítás / visszavonás:** ha jogtulajdonos vagy megemlített személy vagy, és helyreigazítást vagy visszavonást szeretnél, írj az alexio@trom.tf címre; 7 napon belül válaszolunk.
 - A közlemény az alkalmazásban is látható (lábléc, RO / EN / FR).
 
@@ -97,4 +97,4 @@ Apache-2.0 licenc — lásd a LICENSE fájlt
 Alexio — Alexandru-Ionuț Chiuță, elérhetőség: alexio@trom.tf. Az alkalmazás TROM-önkéntesként említi.
 
 ## Összefoglaló
-A Profund („Mély”) egyfájlos, trade-free kérdéskártyás játék (150 kártya) tartalmas beszélgetésekhez, románul, angolul és franciául. Négy játékmódot kínál, opcionális (csak memóriában élő) játékoslistát, amely megmutatja, kinek kell válaszolnia, billentyűparancsokat, online kártyapaklit, PDF-be nyomtatható kártyákat és szöveges letöltést. Csak a választott nyelv tárolódik a localStorage-ban; külső kéréseket nem találtunk, a kapcsolatfelvételi űrlap mailto-t használ. A deepcards.org alapján átdolgozva. Az MIT licenc csak a kódra és a szerző saját hozzájárulására vonatkozik; az eredeti kérdések jogtulajdonosaiknál maradnak. Helyesbítési/visszavonási kérelmek: alexio@trom.tf (válasz 7 napon belül).
+A Profund („Mély”) egyfájlos, trade-free kérdéskártyás játék (150 kártya) tartalmas beszélgetésekhez, románul, angolul és franciául. Négy játékmódot kínál, opcionális (csak memóriában élő) játékoslistát, amely megmutatja, kinek kell válaszolnia, billentyűparancsokat, online kártyapaklit, PDF-be nyomtatható kártyákat és szöveges letöltést. Csak a választott nyelv tárolódik a localStorage-ban; külső kéréseket nem találtunk, a kapcsolatfelvételi űrlap mailto-t használ. A deepcards.org alapján átdolgozva. Az Apache-2.0 licenc csak a kódra és a szerző saját hozzájárulására vonatkozik; az eredeti kérdések jogtulajdonosaiknál maradnak. Helyesbítési/visszavonási kérelmek: alexio@trom.tf (válasz 7 napon belül).
