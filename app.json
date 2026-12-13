@@ -19,8 +19,8 @@
     "profund_daily",
     "profund_lang"
   ],
-  "sizeBytes": 1153420,
-  "sha256": "67412611aa5714b9a77b9fd5b2388780f24f54c904835a5eca76dd57a6816576",
+  "sizeBytes": 1153441,
+  "sha256": "b1a0d6aea31eb45711b7830e89c5b82e73fc79091e7c7bbc86ede265b72f8a27",
   "csp": {
     "present": true,
     "directives": {
