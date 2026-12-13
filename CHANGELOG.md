@@ -1,5 +1,9 @@
 # Jurnal de modificări
 
+## Nelansat
+
+- Tastatură: F adaugă/scoate cartea din favorite; butoanele de joc declară scurtăturile prin `aria-keyshortcuts`; test `tests/fav-key.test.mjs`.
+
 ## 2.1.5 — 2026-12-13
 
 - Reparat: scriptul principal era blocat de politica de securitate a paginii (hash rămas în urmă după relicențiere), deci jocul nu pornea.
