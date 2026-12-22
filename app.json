@@ -19,8 +19,8 @@
     "profund_daily",
     "profund_lang"
   ],
-  "sizeBytes": 1184648,
-  "sha256": "52a92fe0c52b746deae883b3cdd95a10c9e62c839560a5bdc8f6b573f3c6c899",
+  "sizeBytes": 1187085,
+  "sha256": "4bbd2d2d4c3cab0e77c767612c16414d3e2f14cdd63358dc2ad89c53aa6f0998",
   "csp": {
     "present": true,
     "directives": {
@@ -33,7 +33,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self' blob:",
-      "script-src": "'self' blob: sha256×9",
+      "script-src": "'self' blob: sha256×10",
       "connect-src": "'self'",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
