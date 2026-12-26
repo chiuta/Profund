@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "profund",
   "name": "Profund – aprindem conversații cu sens",
-  "version": "2.1.5",
-  "updated": "2026-12-13",
+  "version": "2.2.0",
+  "updated": "2026-12-26",
   "description": "Profund: joc de întrebări „fără-troc” (trade-free) care aprinde conversații cu sens. Un singur fișier HTML, offline, în opt limbi, fără cont. #FaraVorbeGoale",
   "egress": [],
   "permissions": [
@@ -19,8 +19,8 @@
     "profund_daily",
     "profund_lang"
   ],
-  "sizeBytes": 1193401,
-  "sha256": "22936067e8b6d2efad5ae88ffe50452bdf1be7d6203eef83532c5316d9617f14",
+  "sizeBytes": 1194080,
+  "sha256": "5f07d76cdb6c6152acbacfbe1e659130ac7937f2db8261e6816a190f7671e25d",
   "csp": {
     "present": true,
     "directives": {
