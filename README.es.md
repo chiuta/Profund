@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versión:** 2.2.2 · **Última actualización:** 2026-12-27
+**Versión:** 2.3.0 · **Última actualización:** 2027-01-02
 
 Idiomas de la interfaz: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -18,7 +18,7 @@ Profund es un juego de 150 cartas con preguntas que abren conversaciones, en un 
 
 ## Funciones
 
-- Interfaz en 8 idiomas (botones RO / EN / FR / IT / ES / PT / DE / HU); las 150 preguntas existen en rumano, inglés y francés (los demás idiomas muestran la versión en inglés).
+- Interfaz en 8 idiomas (botones RO / EN / FR / IT / ES / PT / DE / HU); las 150 preguntas se muestran en el idioma elegido, en los 8 idiomas. Límite: las versiones en italiano, español, portugués, alemán y húngaro son traducciones automáticas, hechas con ayuda de IA y no revisadas por hablantes nativos; la versión de referencia es la rumana.
 - Presentación: qué es el juego, sus tres ideas y qué podría pasar.
 - Cuatro modos de juego descritos: «Ia & Răspunde» (Toma y responde, 2–6 personas), «Ghicește» (Adivina, 2–6), «Declanșator de conversații» (Detonante de conversaciones, 4–20), «FărăRăspuns – TreciLaAcțiune» (Sin respuesta – Pasa a la acción, 2–10).
 - Juego en línea: las preguntas van en bloques de 10; pulsas una carta para darle la vuelta. Botones «Carte la întâmplare» (Carta al azar), «Amestecă pachetul» (Barajar el mazo), «Următoarea carte» (Siguiente carta).

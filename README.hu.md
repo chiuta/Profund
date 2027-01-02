@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-**Verzió:** 2.2.2 · **Utolsó frissítés:** 2026-12-27
+**Verzió:** 2.3.0 · **Utolsó frissítés:** 2027-01-02
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -18,7 +18,7 @@ A Profund egy 150 kártyából álló játék beszélgetéseket megnyitó kérd�
 
 ## Funkciók
 
-- 8 nyelvű felület (RO / EN / FR / IT / ES / PT / DE / HU gombok); a 150 kérdés románul, angolul és franciául létezik (a többi nyelven az angol változat látható).
+- 8 nyelvű felület (RO / EN / FR / IT / ES / PT / DE / HU gombok); a 150 kérdés a választott nyelven jelenik meg, mind a 8 nyelven. Korlát: az olasz, spanyol, portugál, német és magyar változat gépi fordítás, amely MI segítségével készült, és anyanyelvi beszélők nem ellenőrizték; a román változat az irányadó.
 - Bemutató: mi a játék, a három alapgondolata, és mi történhet.
 - Négy leírt játékmód: „Ia & Răspunde” (Húzz és válaszolj, 2–6 fő), „Ghicește” (Találd ki, 2–6), „Declanșator de conversații” (Beszélgetésindító, 4–20), „FărăRăspuns – TreciLaAcțiune” (Válasz nélkül – Térj át a cselekvésre, 2–10).
 - Online játék: a kérdések 10-es blokkokban vannak; egy kártyára kattintva megfordítod. Gombok: „Carte la întâmplare” (Véletlen kártya), „Amestecă pachetul” (Pakli keverése), „Următoarea carte” (Következő kártya).

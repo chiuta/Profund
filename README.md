@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version:** 2.2.2 · **Last updated:** 2026-12-27
+**Version:** 2.3.0 · **Last updated:** 2027-01-02
 
 **Status:** stable; legal status: author consent of rightsholders (deepcards.org) NOT confirmed — to be clarified by the author; review 2026-10-27 applied (see CHANGELOG.md); unified local multiplayer is **planned**, not yet implemented · **Offline:** complete (no network requests)
 
@@ -20,7 +20,7 @@ Profund is a game of 150 cards with questions that open up conversations, in a s
 
 ## Features
 
-- Interface in 8 languages (RO / EN / FR / IT / ES / PT / DE / HU buttons); the 150 questions exist in Romanian, English and French (the other languages show the English version).
+- Interface in 8 languages (RO / EN / FR / IT / ES / PT / DE / HU buttons); the 150 questions are shown in the chosen language, in all 8 languages. Limit: the Italian, Spanish, Portuguese, German and Hungarian versions are automatic translations, made with AI assistance and not reviewed by native speakers; the Romanian version is the source.
 - Introduction: what the game is, its three ideas and what might happen.
 - Four game modes described: "Ia & Răspunde" (Take & Answer, 2–6 people), "Ghicește" (Guess, 2–6), "Declanșator de conversații" (Conversation Starter, 4–20), "FărăRăspuns – TreciLaAcțiune" (No Answer – Go to Action, 2–10).
 - Online play: the questions come in blocks of 10; you press a card to flip it. Buttons "Carte la întâmplare" (Random card), "Amestecă pachetul" (Shuffle the deck), "Următoarea carte" (Next card).
