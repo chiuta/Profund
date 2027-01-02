@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-**Version:** 2.2.2 · **Zuletzt aktualisiert:** 2026-12-27
+**Version:** 2.3.0 · **Zuletzt aktualisiert:** 2027-01-02
 
 Oberflächensprachen: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -18,7 +18,7 @@ Profund ist ein Spiel mit 150 Karten voller Fragen, die Gespräche eröffnen, in
 
 ## Funktionen
 
-- Oberfläche in 8 Sprachen (Schaltflächen RO / EN / FR / IT / ES / PT / DE / HU); die 150 Fragen gibt es auf Rumänisch, Englisch und Französisch (die anderen Sprachen zeigen die englische Fassung).
+- Oberfläche in 8 Sprachen (Schaltflächen RO / EN / FR / IT / ES / PT / DE / HU); die 150 Fragen erscheinen in der gewählten Sprache, in allen 8 Sprachen. Einschränkung: Die italienische, spanische, portugiesische, deutsche und ungarische Fassung sind automatische Übersetzungen, mit KI-Unterstützung erstellt und nicht von Muttersprachlern geprüft; maßgeblich ist die rumänische Fassung.
 - Vorstellung: was das Spiel ist, seine drei Ideen und was passieren könnte.
 - Vier beschriebene Spielmodi: „Ia & Răspunde“ (Nimm & antworte, 2–6 Personen), „Ghicește“ (Rate, 2–6), „Declanșator de conversații“ (Gesprächsauslöser, 4–20), „FărăRăspuns – TreciLaAcțiune“ (Ohne Antwort – Geh zur Tat über, 2–10).
 - Online-Spiel: Die Fragen sind in Blöcken zu je 10 angeordnet; ein Klick auf eine Karte dreht sie um. Schaltflächen „Carte la întâmplare“ (Zufällige Karte), „Amestecă pachetul“ (Stapel mischen), „Următoarea carte“ (Nächste Karte).

@@ -1,5 +1,12 @@
 # Jurnal de modificări
 
+## 2.3.0 — 2027-01-02
+
+- Întrebările în toate cele 8 limbi: cele 150 de întrebări sunt afișate în limba aleasă (ro, en, fr, it, es, pt, de, hu), iar documentația nu mai spune că italiana, spaniola, portugheza, germana și maghiara arată varianta engleză. Traducerile existau deja în aplicație; au fost recitite integral față de originalul românesc și corectate 16 formulări (11 în maghiară, 2 în germană, câte una în italiană, spaniolă și portugheză), între care o propoziție maghiară din care lipsea un cuvânt și „împlinit(ă)” redat greșit prin „mulțumit(ă)”.
+- Notă nouă în subsol, în cele 8 limbi, și în README: variantele it/es/pt/de/hu sunt traduceri automate, făcute cu asistență AI și nerevizuite de vorbitori nativi; sursa este varianta în română.
+- Test nou (`tests/intrebari-8-limbi.test.mjs`): 150 de întrebări nevide și distincte în fiecare limbă, niciuna din it/es/pt/de/hu identică cu varianta engleză, română sau franceză, fără placeholder-e ori chei brute, iar schimbarea limbii schimbă textul cărții trase și al cărților din grilă.
+- Limite: recitirea a fost făcută tot cu asistență AI, nu de vorbitori nativi; pot rămâne formulări nefirești, mai ales în maghiară. Termenul „trade-free” a rămas netradus în it/es/pt/de/hu. Originea exactă a traducerilor anterioare nu e documentată în depozit.
+
 ## 2.2.2 — 2026-12-27
 
 - fff-kit 1.8.5: bara de zoom nu mai acoperă controale; anularea importului și sincronizarea nu mai pierd date.
